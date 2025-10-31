@@ -1,0 +1,7 @@
+Groq dan Model LLM
+==================
+Groq adalah perusahaan yang mengembangkan prosesor AI berperforma tinggi untuk mempercepat inferensi model pembelajaran mesin.
+
+Groq API menyediakan akses ke model bahasa besar (Large Language Model, LLM) seperti LLaMA atau Mixtral dengan latensi sangat rendah. Model ini dapat digunakan untuk aplikasi chatbot, analisis teks, dan sistem tanya-jawab berbasis dokumen.
+
+Salah satu keunggulan Groq adalah arsitektur prosesor yang dioptimalkan untuk eksekusi paralel, memungkinkan hasil generasi yang cepat dan efisien. Pengembang dapat mengintegrasikan Groq API menggunakan FastAPI atau Streamlit untuk membuat antarmuka interaktif berbasis RAG (Retrieval-Augmented Generation).

@@ -1,0 +1,7 @@
+Teknologi Kecerdasan Buatan (Artificial Intelligence, AI)
+==========================================================
+Kecerdasan buatan adalah cabang ilmu komputer yang berfokus pada pembuatan sistem yang dapat meniru kemampuan kognitif manusia seperti pembelajaran, penalaran, dan persepsi.
+
+Salah satu bidang utama dalam AI adalah pembelajaran mesin (machine learning), di mana algoritma dilatih menggunakan data untuk membuat prediksi atau keputusan tanpa pemrograman eksplisit. Deep learning merupakan cabang machine learning yang menggunakan jaringan saraf tiruan (neural networks) dengan banyak lapisan untuk mengenali pola kompleks.
+
+Penerapan AI sangat luas, mulai dari analisis data, kendaraan otonom, pengenalan suara, hingga sistem rekomendasi. Model besar seperti LLM (Large Language Model) telah membawa kemajuan signifikan dalam bidang pemrosesan bahasa alami.

@@ -1,0 +1,7 @@
+Energi Terbarukan
+=================
+Energi terbarukan adalah energi yang berasal dari sumber daya alam yang dapat diperbarui secara alami, seperti sinar matahari, angin, air, biomassa, dan panas bumi.
+
+Energi surya adalah salah satu bentuk energi terbarukan paling populer. Panel surya (solar panel) mengubah cahaya matahari menjadi listrik melalui efek fotovoltaik. Turbin angin memanfaatkan aliran udara untuk menggerakkan generator listrik.
+
+Keuntungan energi terbarukan termasuk pengurangan emisi gas rumah kaca dan keberlanjutan jangka panjang. Namun, tantangan utamanya adalah ketergantungan pada kondisi cuaca dan kebutuhan infrastruktur yang tinggi.
